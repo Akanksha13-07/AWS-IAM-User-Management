@@ -1,0 +1,44 @@
+# =============================================================================
+# AWS Security & Credential Protection (NEVER commit secrets to Git)
+# =============================================================================
+.aws/
+credentials
+config
+*credentials*.csv
+*accessKeys*.csv
+*access_keys*.csv
+*password*.txt
+*secret*
+
+# SSH & EC2 Key Pairs
+*.pem
+*.ppk
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+
+# Environment & Configuration Secrets
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Unredacted / Raw Screenshots Staging (keep raw captures out of version control)
+screenshots/raw/
+screenshots/*unredacted*
+
+# =============================================================================
+# Operating System & Editor Files
+# =============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
